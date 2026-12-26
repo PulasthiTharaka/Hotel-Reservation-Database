@@ -1,5 +1,10 @@
 # Hotel Reservation Database
 
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-047857?style=flat)
+![Tables](https://img.shields.io/badge/Tables-11-047857?style=flat)
+
 A relational database for hotel bookings. It covers guests, room, hall and dining reservations, extra services, payments and the administrators who approve each booking.
 
 ## Data model
